@@ -1,1 +1,2 @@
-python-telegram-bot
+urllib3==2.0.7
+python-telegram-bot==13.13
